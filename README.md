@@ -2,7 +2,7 @@
 
 ### Aeronautical engineer who builds flight hardware — and the software around it.
 
-B.Eng. in Aeronautical Engineering, Facultad Politécnica – Universidad Nacional de Asunción (Paraguay) · Technology Development Manager at CAMIPAR (Century 21 Paraguay)
+B.Eng. in Aeronautical Engineering, Facultad Politécnica – Universidad Nacional de Asunción (Paraguay) · Technology development at CAMIPAR
 
 **Now:** integrating the control electronics of a 600 N N₂O/ethanol bipropellant rocket engine (my thesis) ahead of hot-fire tests, and preparing the first flight of a 2.5 kg sheet-metal fixed-wing UAV.
 
@@ -22,7 +22,7 @@ Research on passive rocket stabilization presented at the AIAA Student Conferenc
 
 #### Software in production
 
-C21GO, a React Native/Expo + Node.js app used by 900 people across the Century 21 Paraguay network · in-house infrastructure above 99.5 % uptime · BigQuery and Looker Studio pipelines · LLM agents on the Claude API. That code is private to the company; the activity graph above includes it.
+C21GO, a React Native/Expo + Node.js app used by 900 people across the Century 21 Paraguay network · data pipelines and dashboards on BigQuery and Looker Studio · LLM agents on the Claude API. That code is private; the activity graph above includes it.
 
 #### Stack
 
