@@ -18,7 +18,7 @@ B.Eng. in Aeronautical Engineering, Facultad Politécnica – Universidad Nacion
 | **VFR aeronautical charts** | 1:50,000 and 1:80,000 charts on 60×80 cm sheets with scripted cartographic layout. | QGIS · PyQGIS |
 | **NACA 0012 with vortex generators** | Counter-rotating vortex-generator pair, angle-of-attack sweep. | ANSYS Fluent |
 
-Research on passive rocket stabilization presented at the AIAA Student Conference Region VII and the 3rd South American IEOM Conference (2022). President of the FP-UNA Aerospace Club since 2023 · AIAA member.
+Research on passive rocket stabilization presented at the AIAA Student Conference Region VII and the 3rd South American IEOM Conference (2022). President of the FP-UNA Aerospace Club 2023–2025 · AIAA member.
 
 #### Software in production
 
