@@ -10,8 +10,8 @@ B.Eng. in Aeronautical Engineering, Facultad Politécnica – Universidad Nacion
 
 | Project | What I did | Tools |
 |---|---|---|
-| **N₂O/ethanol bipropellant engine, 600 N class** · 2023–now | Designed chamber, injector and a staged ignition sequence (LPG/O₂ → ethanol/O₂ → ethanol/N₂O), validated with a transient reacting CFD campaign (0–330 ms). First version (MALP-1) presented at CONACES 2023 (Mexican Space Agency). | ANSYS Fluent · RPA · SolidWorks |
-| **Fixed-wing UAV, 2.5 kg** · 2026 | Team Manager of 9. Pusher, H-tail, tricycle gear; 5052/2024 aluminum sheet-metal airframe for a 25 m/s, 3.5–4.5 g envelope; led laser cutting, bending and riveting. | Fusion 360 Sheet Metal · XFLR5 · SolidWorks |
+| **[N₂O/ethanol bipropellant engine, 600 N class](https://github.com/macogonza24-cloud/n2o-ethanol-bipropellant-engine)** · 2023–now | Designed chamber, injector and a staged ignition sequence (LPG/O₂ → ethanol/O₂ → ethanol/N₂O), validated with a transient reacting CFD campaign (0–330 ms). An early version was presented at CONACES 2023 (Mexican Space Agency). | ANSYS Fluent · RPA · SolidWorks |
+| **[Fixed-wing UAV, 2.5 kg](https://github.com/macogonza24-cloud/fixed-wing-uav-sheet-metal)** · 2026 | Team Manager of 9. Pusher, H-tail, tricycle gear; 5052/2024 aluminum sheet-metal airframe for a 25 m/s, 3.5–4.5 g envelope; led laser cutting, bending and riveting. | Fusion 360 Sheet Metal · XFLR5 · SolidWorks |
 | **ARASUNU II rocket** · LASC 2022 | Non-pyrotechnic payload ejection driven by a confined custom spring. Team won the Rick Maschek Engineering Award for Technical Excellence. | CAD · machining |
 | **URUTAU 1 rocket** · LASC 2023 | Designed and built the rollerons for passive roll stabilization. Team won the Rick Maschek Award for Engineering Innovation. | CAD · fabrication |
 | **GuaraniSat-2** · Paraguayan Space Agency, 2024 | Supported the communications subsystem of a 3U nanosatellite: radio link and antennas. | RF link budget · antennas |
